@@ -4,6 +4,10 @@ packages:
 
 minimumReleaseAge: 2880
 
+minimumReleaseAgeExclude:
+  # ecosystem-ci smoke test: freshly pinned toolchain packages
+  - '@oxc-project/*'
+
 catalog:
   '@playwright/test': 1.65.2
   '@sveltejs/adapter-cloudflare': ^8.0.0
