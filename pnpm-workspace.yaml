@@ -32,8 +32,8 @@ catalog:
   svelte: ^5.57.1
   svelte-check: ^4.7.6
   typescript: ^6.0.3
-  vite: npm:@voidzero-dev/vite-plus-core@0.0.0-commit.4593ae4099ec3a3aa0f39a8dfe61b0aac0322f91
-  vite-plus: 0.0.0-commit.4593ae4099ec3a3aa0f39a8dfe61b0aac0322f91
+  vite: npm:@voidzero-dev/vite-plus-core@0.0.0-commit.660affa53ce654d80433532ab9db25b11ada150f
+  vite-plus: 0.0.0-commit.660affa53ce654d80433532ab9db25b11ada150f
   vitest: 5.1.2
   vitest-browser-svelte: ^3.1.0
   wrangler: ^4.118.0
