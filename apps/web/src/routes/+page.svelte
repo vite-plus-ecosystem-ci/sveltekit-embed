@@ -49,10 +49,10 @@
 			Embed media in<br />your Svelte apps.
 		</h1>
 		<p class="mt-6 max-w-136 text-xl text-muted">
-			A collection of {components.length} embed components I use on a regular
-			basis, packaged up for use: videos, podcasts, social posts and code.
-			They work in Svelte files and in Markdown with mdsvex, which is how
-			this site is written.
+			A collection of {components.length} embed components I use on a
+			regular basis, packaged up for use: videos, podcasts, social
+			posts and code. They work in Svelte files and in Markdown with
+			mdsvex, which is how this site is written.
 		</p>
 		<div class="mt-8 flex flex-wrap gap-3">
 			<button
@@ -106,12 +106,17 @@
 				class="link text-base-content"
 				href={site.discussions}
 				target="_blank"
-				rel="noopener noreferrer">Request an embed</a
+				rel="noopener noreferrer"
 			>
+				Request an embed
+			</a>
 			or use
-			<a class="link text-base-content" href={href_of('GenericEmbed')}
-				>GenericEmbed</a
-			>.
+			<a
+				class="link text-base-content"
+				href={href_of('GenericEmbed')}
+			>
+				GenericEmbed
+			</a>.
 		</p>
 	</div>
 
@@ -123,9 +128,9 @@
 		>
 			<h3 class="text-xl font-semibold">
 				{category.label}
-				<span class="ml-1 font-sans text-base font-normal text-muted"
-					>{entries.length}</span
-				>
+				<span class="ml-1 font-sans text-base font-normal text-muted">
+					{entries.length}
+				</span>
 			</h3>
 			<ul>
 				{#each entries as component (component.name)}
@@ -134,9 +139,9 @@
 							href={href_of(component.name)}
 							class="entry group grid items-baseline gap-x-6 py-3 sm:grid-cols-[11rem_minmax(0,1fr)_auto]"
 						>
-							<span class="name font-display text-2xl font-semibold"
-								>{component.name}</span
-							>
+							<span class="name font-display text-2xl font-semibold">
+								{component.name}
+							</span>
 							<span class="text-muted">{component.description}</span>
 							<ArrowRightIcon
 								class="hidden size-5 self-center opacity-0 transition-opacity group-hover:opacity-100 group-focus-visible:opacity-100 sm:block"
